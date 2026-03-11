@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aruna | ML Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Orbs for Premium Aesthetic -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <header>
+        <div class="header-container">
+            <h2 class="logo">Aruna<span class="dot"></span></h2>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <select id="themeSelector" class="theme-select" aria-label="Select Theme">
+                    <option value="dark">Dark Mode (Default)</option>
+                    <option value="light">Light Mode</option>
+                </select>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero fade-in">
+            <div class="hero-text">
+                <div class="badge">Available for Work</div>
+                <h1>Hello, I'm <span class="text-gradient">Aruna</span></h1>
+                <h3>Machine Learning Engineer</h3>
+                <p>An AI & Data Science student passionate about building intelligent systems and creating data-driven
+                    solutions.</p>
+                <div class="buttons">
+                    <a href="https://github.com/1A2R3U4N5A" target="_blank" class="btn primary">GitHub</a>
+                    <a href="https://linkedin.com/in/g-aruna" target="_blank" class="btn outline">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="fade-in section-block">
+            <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+            <div class="about-content glass-panel">
+                <p>
+                    I am an aspiring Machine Learning Engineer seeking an opportunity to apply programming,
+                    data analysis, and model development skills to create data-driven solutions. I love tackling
+                    complex challenges and learning new technologies to build efficient systems.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="fade-in section-block">
+            <h2 class="section-title">My <span class="text-gradient">Skills</span></h2>
+            <div class="skill-grid">
+                <div class="card glass-panel">
+                    <div class="icon">💻</div>
+                    <h3>Programming</h3>
+                    <p>Java, C</p>
+                </div>
+                <div class="card glass-panel">
+                    <div class="icon">🤖</div>
+                    <h3>AI & ML</h3>
+                    <p>Machine Learning, Deep Learning</p>
+                </div>
+                <div class="card glass-panel">
+                    <div class="icon">🤝</div>
+                    <h3>Soft Skills</h3>
+                    <p>Communication, Time Management</p>
+                </div>
+                <div class="card glass-panel">
+                    <div class="icon">🌍</div>
+                    <h3>Languages</h3>
+                    <p>English, German (Basic)</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="fade-in section-block">
+            <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+            <div class="project-grid">
+                <div class="project-card glass-panel">
+                    <div class="project-content">
+                        <h3>Intrusion Detection System</h3>
+                        <p>Developed a machine learning based IDS for IoT smart irrigation using NSL-KDD dataset including preprocessing, feature engineering and real-time classification. Evaluated LR, KNN, SVM, AdaBoost and Random Forest.</p>
+                        <div class="tags">
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">SVM/KNN</span>
+                            <span class="tag">Security</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card glass-panel">
+                    <div class="project-content">
+                        <h3>Online Voting System</h3>
+                        <p>Built a REST-based full-stack voting platform with authentication and one-user-one-vote mechanism. Implemented CRUD operations with real-time tallying and a responsive UI.</p>
+                        <div class="tags">
+                            <span class="tag">HTML/JS</span>
+                            <span class="tag">Express</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card glass-panel">
+                    <div class="project-content">
+                        <h3>Smart Campus Event Management</h3>
+                        <p>Developed role-based access system (Admin/User) with protected routes. Implemented participation tracking, dynamic UI rendering, and database integrity checks.</p>
+                        <div class="tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-panel">
+                    <div class="project-content">
+                        <h3>Watermelon Leaf Disease Classification</h3>
+                        <p>Developed a CNN-based image classification model to detect healthy and diseased watermelon leaves using preprocessing, augmentation, and an end-to-end prediction pipeline.</p>
+                        <div class="tags">
+                            <span class="tag">Deep Learning</span>
+                            <span class="tag">CNN</span>
+                            <span class="tag">Image Classification</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="fade-in section-block">
+            <h2 class="section-title">Let's <span class="text-gradient">Connect</span></h2>
+            <div class="contact-container">
+                <form id="contactForm" class="glass-panel">
+                    <div class="input-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">Send Message</button>
+                    <p id="response"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Aruna | Machine Learning Engineer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
